@@ -36,7 +36,7 @@ The calculator will open in your web browser.
 The objective of this project is to practice HTML, CSS, and JavaScript concepts by creating a functional calculator application.
 
 👨‍💻 Author
-
+Chithra
 Created as a beginner frontend development project.
 
 📜 License
